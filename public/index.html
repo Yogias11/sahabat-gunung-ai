@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahabat Gunung UI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="chat-card">
+    <div class="header">
+        <img src="https://api.dicebear.com/7.x/bottts/svg?seed=mountain" alt="Logo">
+        <div class="header-info">
+            <h3>Sahabat Gunung</h3>
+            <span><span class="online-dot"></span> Selalu Aktif</span>
+        </div>
+    </div>
+
+    <div class="chat-body" id="chatBody">
+        <div class="msg msg-bot">
+            Halo, Sobat Pendaki! 👋<br>
+            Gunung mana yang ingin kamu taklukkan hari ini? Kami punya rekomendasi terbaik untukmu.
+        </div>
+        <div class="chip-container">
+            <button class="chip" onclick="sendMsg('Cek Open Trip')">📅 Open Trip</button>
+            <button class="chip" onclick="sendMsg('Sewa Alat Camping')">⛺ Sewa Alat</button>
+            <button class="chip" onclick="sendMsg('Jasa Porter')">🎒 Jasa Porter</button>
+        </div>
+    </div>
+
+    <div class="input-box">
+        <input type="text" id="userInput" placeholder="Tanyakan sesuatu..." onkeypress="handleEnter(event)">
+        <button class="send-btn" onclick="processInput()">></button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
